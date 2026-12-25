@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>UHC-ASCII-Wallpapers</AssemblyName>
+    <RootNamespace>UhcAsciiWallpapers</RootNamespace>
+    <Version>1.0.0</Version>
+    <Authors>UHC</Authors>
+    <Product>UHC ASCII Wallpapers for Windows</Product>
+    <Description>Live animated ASCII desktop wallpaper engine for Windows 10/11 by UHC</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2903.40" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="wwwroot\**\*.*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+</Project>
